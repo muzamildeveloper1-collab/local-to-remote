@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>jqueery</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"
+        integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g=="
+        crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+</head>
+<body style="background-color: aqua ; font-family: 'Courier New', Courier,;">
+        <div class="main">
+            <div><button class="flip" style="font-size: larger; color: white; background-color: black; width:80px;font-style: italic; font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;">flip</button></div>
+            <h1 class="well">wellcome</h1>
+            <input id="input" type="text" placeholder="enter you name">
+        </div>
+        <br>
+        <br>
+
+          <div class="main2">
+            <div><button class="hover" style="font-size: larger; color: white; background-color: black; width:80px;font-style: italic; font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;">hover</button></div>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Obcaecati hic placeat rem minus beatae labore explicabo fugiat, debitis facilis ullam voluptatum, earum voluptate iste nihil, necessitatibus repudiandae totam consequatur a!</p>
+            <input class="name" type="text" placeholder="enter you name">
+        </div>
+
+    <script>
+        $(document).ready(function(){
+            $(".flip").click(function(){
+                $(".well").slideToggle("slow")
+            });
+
+            $(".hover").focus(function(){
+                $("#input,p").css("background-color","red" , "coursor" ,"pointer",)
+            });
+
+            
+            $(".name").click(function(){
+            alert("this is a simple info for admin")
+            });
+        });
+    </script>
+
+
+
+</body>
+
+</html>
